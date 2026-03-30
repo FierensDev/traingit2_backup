@@ -1,11 +1,8 @@
-name: name bug
-title: title bug
-description: description bug
-labels: ["bug", "triage"]
-projects: ["octo-org/1", "octo-org/44"]
-# assignees:
-#   - octocat
-type: bug
+name: name
+title: title
+description: description
+labels: ["bug"]
+
 body:
   - type: markdown
     attributes:
