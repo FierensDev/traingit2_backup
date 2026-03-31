@@ -1,4 +1,4 @@
-## Description
+## Description of the bug
 
 ## Closes
 Closes #
