@@ -1,13 +1,12 @@
 name: Bug
-title: title
+title: "[BUG] - "
 description: Signaler un bug ou quelque chose qui ne fonctionne pas correctement
 labels: ["bug"]
 
 body:
   - type: markdown
     attributes:
-      value: |
-        Thanks for taking the time to fill out this bug report!
+      value: "Exemple de titre : [BUG] - Chargement infini au changement de page"
   - type: input
     id: contact
     attributes:
