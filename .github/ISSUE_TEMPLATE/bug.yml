@@ -9,7 +9,6 @@ body:
       value: |
         Merci de nous avoir fait part de ce probleme :)
         Exemple de titre : [BUG] - Chargement infini au changement de page
-
   - type: textarea
     id: what-happened
     attributes:
@@ -18,7 +17,6 @@ body:
       placeholder: So i wanted to go on homepage and then it was loading for 5minutes...
     validations:
       required: true
-
   - type: dropdown
     id: version
     attributes:
@@ -30,7 +28,6 @@ body:
       default: 0
     validations:
       required: true
-
   - type: dropdown
     id: plateform
     attributes:
