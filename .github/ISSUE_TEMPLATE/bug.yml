@@ -7,16 +7,15 @@ body:
   - type: markdown
     attributes:
       value: |
+        Merci de nous avoir fait part de ce probleme :)
         Exemple de titre : [BUG] - Chargement infini au changement de page
-        Thanks for taking the time to fill out this bug report!
   - type: input
     id: contact
     attributes:
-      label: Contact Details
-      description: How can we get in touch with you if we need more info?
+      label: Contact
+      description: Comment pouvons nous vous joindre si nous avons besoin de plus d'informations?
       placeholder: ex. email@example.com
-    validations:
-      required: false
+
   - type: textarea
     id: what-happened
     attributes:
