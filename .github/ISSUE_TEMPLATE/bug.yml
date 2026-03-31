@@ -2,6 +2,7 @@ name: Bug
 title: "[BUG] - "
 description: Signaler un bug ou quelque chose qui ne fonctionne pas correctement
 labels: ["bug"]
+assignees: ["FierensDev"] 
 
 body:
   - type: markdown
