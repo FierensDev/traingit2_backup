@@ -14,17 +14,9 @@ body:
     attributes:
       label: Describe the enhancement
       description: Explain what you'd like to see improved or added, and why it would be useful.
-      placeholder: It would be great to have a dark mode option because...
+      placeholder: It would be great to add ... because ...
     validations:
       required: true
-  - type: textarea
-    id: current-behavior
-    attributes:
-      label: Current behavior
-      description: How does it work right now? (optional)
-      placeholder: Currently there is no way to switch themes...
-    validations:
-      required: false
   - type: checkboxes
     id: terms
     attributes:
