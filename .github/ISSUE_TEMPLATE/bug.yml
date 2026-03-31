@@ -17,7 +17,15 @@ body:
       placeholder: So i wanted to go on homepage and then it was loading for 5minutes...
     validations:
       required: true
-  
+  - type: dropdown
+    id: plateform
+    attributes:
+      multiple: true
+      options: 
+        - phone
+        - tablet
+        - computer
+        - other
   - type: dropdown
     id: browsers
     attributes:
