@@ -1,6 +1,6 @@
-name: name
+name: Bug
 title: title
-description: description
+description: Signaler un bug ou quelque chose qui ne fonctionne pas correctement
 labels: ["bug"]
 
 body:
