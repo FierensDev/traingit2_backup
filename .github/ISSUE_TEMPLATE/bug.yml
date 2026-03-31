@@ -9,22 +9,16 @@ body:
       value: |
         Merci de nous avoir fait part de ce probleme :)
         Exemple de titre : [BUG] - Chargement infini au changement de page
-  - type: input
-    id: contact
-    attributes:
-      label: Contact
-      description: Comment pouvons nous vous joindre si nous avons besoin de plus d'informations?
-      placeholder: ex. email@example.com
 
   - type: textarea
     id: what-happened
     attributes:
-      label: What happened?
-      description: Also tell us, what did you expect to happen?
-      placeholder: Tell us what you see!
-      value: "A bug happened!"
+      label: Explain the bug
+      description: You can tell us what did you expect to happen first and then what happen.
+      placeholder: So i wanted to go on homepage and then it was loading for 5minutes...
     validations:
       required: true
+
   - type: dropdown
     id: version
     attributes:
@@ -36,6 +30,16 @@ body:
       default: 0
     validations:
       required: true
+
+  - type: dropdown
+    id: plateform
+    attributes:
+      multiple: true
+      options: 
+        - phone
+        - tablet
+        - computer
+        - other
   - type: dropdown
     id: browsers
     attributes:
