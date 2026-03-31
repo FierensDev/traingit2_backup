@@ -7,7 +7,6 @@ body:
   - type: markdown
     attributes:
       value: |
-        Merci de nous avoir fait part de ce probleme :)
         Exemple de titre : [BUG] - Chargement infini au changement de page
   - type: textarea
     id: what-happened
@@ -27,22 +26,6 @@ body:
         - tablet
         - computer
         - other
-  - type: dropdown
-    id: browsers
-    attributes:
-      label: What browsers are you seeing the problem on?
-      multiple: true
-      options:
-        - Firefox
-        - Chrome
-        - Safari
-        - Microsoft Edge
-  - type: textarea
-    id: logs
-    attributes:
-      label: Relevant log output
-      description: Please copy and paste any relevant log output. This will be automatically formatted into code, so no need for backticks.
-      render: shell
   - type: checkboxes
     id: terms
     attributes:
