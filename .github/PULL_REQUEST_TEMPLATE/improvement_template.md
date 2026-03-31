@@ -1,10 +1,13 @@
-## Description of the improvement
+# Description
 
-## Closes
-Closes #
+Fixes # (issue)
+explain the changes of the improvement
 
-## Changes
-- 
+# How it was tested?
 
-## Tests
--
+- [] test 1
+
+# Checklist:
+
+- [] the code is valid (linter)
+- [] it follow the rules of code
