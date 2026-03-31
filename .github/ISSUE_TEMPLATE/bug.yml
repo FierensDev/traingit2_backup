@@ -18,9 +18,9 @@ body:
     validations:
       required: true
   - type: dropdown
-    id: plateform
+    id: device
     attributes:
-      label: obligatoire
+      label: Which device?
       multiple: true
       options: 
         - phone
