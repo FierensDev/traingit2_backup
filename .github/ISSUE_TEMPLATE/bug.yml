@@ -6,7 +6,9 @@ labels: ["bug"]
 body:
   - type: markdown
     attributes:
-      value: "Exemple de titre : [BUG] - Chargement infini au changement de page"
+      value: |
+        Exemple de titre : [BUG] - Chargement infini au changement de page
+        Thanks for taking the time to fill out this bug report!
   - type: input
     id: contact
     attributes:
