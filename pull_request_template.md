@@ -1,10 +1,9 @@
 ## Description
 
-## Closes
-Closes #
+## Closes #
 
 ## Changes
-- 
+-
 
 ## Tests
 -
